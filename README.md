@@ -1,7 +1,4 @@
 ### fawaz
 
-full-stack & ai engineer · [fwz.one](https://fwz.one) · [linkedin](https://linkedin.com/in/fawaaaaz) · thef4waz@gmail.com
+ai and everything about it · [fwz.one](https://fwz.one) · [linkedin](https://linkedin.com/in/fawaaaaz) · thef4waz@gmail.com
 
----
-
-`python` `typescript` `go` `react` `react-native` `nextjs` `langchain` `rag` `postgresql` `docker` `aws` `webrtc`
